@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ice Arena: explore sports, charity, business, study and cooking events, and try our demo ticket booking system.">
+  <title>Tickets | Ice Arena</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">❄ Ice <span>Arena</span></a>
+      <nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="events.html">Events</a><a href="tickets.html" aria-current="page">Tickets</a><a href="facilities.html">Facilities</a><a href="feedback.html">Feedback</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+  <main id="main">
+<section class="page-title"><div class="container"><h1>Ticket booking</h1><p>Choose an activity and a date to test the booking form. No actual tickets or payments are issued.</p></div></section><section class="section"><div class="container"><div class="notice">This is a coursework demonstration, not a live reservation system. All prices, events and dates are illustrative.</div><div class="two-col"><div class="panel"><h2>Booking details</h2><form id="booking-form"><div class="field"><label for="event">Choose an event *</label><select id="event" name="event" required><option value="">Select an activity</option><option value="skating">Public Ice Skating - £12</option><option value="sports">Sports Session - £10</option><option value="charity">Charity Event - £5</option><option value="business">Business Workshop - £15</option><option value="study">Study Session - £6</option><option value="cooking">Cooking Workshop - £18</option></select></div><div class="form-grid"><div class="field"><label for="date">Visit date *</label><input type="date" id="date" name="date" required></div><div class="field"><label for="quantity">Number of tickets (1-10) *</label><input type="number" id="quantity" name="quantity" min="1" max="10" step="1" value="1" required></div><div class="field"><label for="full-name">Full name *</label><input type="text" id="full-name" name="fullName" maxlength="80" autocomplete="name" required></div><div class="field"><label for="email">Email address *</label><input type="email" id="email" name="email" autocomplete="email" required></div></div><button class="btn" type="submit">Create demo booking</button><div id="booking-message" class="message" aria-live="polite"></div></form></div><aside class="panel"><h2>Your price summary</h2><div class="summary-line"><span>Event</span><strong id="ticket-type">Choose an event</strong></div><div class="summary-line"><span>Price per ticket</span><strong id="unit-price">£0.00</strong></div><div class="summary-line"><span>Quantity</span><strong id="ticket-count">1</strong></div><div class="summary-line total"><span>Total</span><span id="total-price">£0.00</span></div><p class="smallprint">The total updates automatically using JavaScript. No payment processing is included.</p></aside></div></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>❄ Ice Arena</strong><div>Community, sport and memorable experiences.</div></div>
+      <div><a href="contact.html">Contact</a> · <a href="feedback.html">Feedback</a><div class="smallprint">Student website prototype - fictional venue and demo bookings.</div></div>
+    </div>
+  </footer>
+</body>
+</html>
